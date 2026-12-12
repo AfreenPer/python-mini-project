@@ -3,10 +3,6 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "python-sample-project"
+name = "basic-pytest-example"
 version = "1.0.0"
-description = "A sample Python project"
-requires-python = ">=3.8"
-
-[tool.setuptools]
-py-modules = ["main"]
+description = "Basic Python pytest example"
